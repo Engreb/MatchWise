@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T20:57:18Z",
+ "generated_at": "2026-12-11T22:02:38Z",
  "status": "warn",
  "checks": [
   {
@@ -7,20 +7,14 @@
    "area": "teams",
    "league": "Ligue 1",
    "message": "Fixtures that can't be predicted (team name not recognised?): Brest, ESTAC Troyes"
-  },
-  {
-   "level": "warn",
-   "area": "teams",
-   "league": "Ligue 2",
-   "message": "Fixtures that can't be predicted (team name not recognised?): Dijon, En Avant Guingamp"
   }
  ],
  "drift": {
   "days": 28,
-  "n": 602,
-  "gap": 0.009537777556717187,
-  "lo": 0.003454567103425908,
-  "hi": 0.015620988010008465,
+  "n": 603,
+  "gap": 0.009516273287558778,
+  "lo": 0.0034430131996898965,
+  "hi": 0.015589533375427659,
   "expected": 0.004096151741283083,
   "flag": false,
   "enough": true
