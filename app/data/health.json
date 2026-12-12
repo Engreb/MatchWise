@@ -1,20 +1,13 @@
 {
- "generated_at": "2026-12-12T03:45:51Z",
- "status": "warn",
- "checks": [
-  {
-   "level": "warn",
-   "area": "teams",
-   "league": "Ligue 1",
-   "message": "Fixtures that can't be predicted (team name not recognised?): Brest, ESTAC Troyes"
-  }
- ],
+ "generated_at": "2026-12-12T20:49:00Z",
+ "status": "ok",
+ "checks": [],
  "drift": {
   "days": 28,
-  "n": 602,
-  "gap": 0.009478544725376532,
-  "lo": 0.0033956387328177165,
-  "hi": 0.015561450717935348,
+  "n": 627,
+  "gap": 0.009754596176063092,
+  "lo": 0.0038852770661707186,
+  "hi": 0.015623915285955466,
   "expected": 0.004096151741283083,
   "flag": false,
   "enough": true
