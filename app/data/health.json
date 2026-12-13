@@ -1,13 +1,26 @@
 {
- "generated_at": "2026-12-13T01:36:15Z",
- "status": "ok",
- "checks": [],
+ "generated_at": "2026-12-13T19:59:57Z",
+ "status": "warn",
+ "checks": [
+  {
+   "level": "warn",
+   "area": "results",
+   "league": "La Liga",
+   "message": "football-data.co.uk results are 4 days behind (1 games missing since 2026-12-07)."
+  },
+  {
+   "level": "warn",
+   "area": "teams",
+   "league": "Ligue 1",
+   "message": "Fixtures that can't be predicted (team name not recognised?): ESTAC Troyes, Rennes"
+  }
+ ],
  "drift": {
   "days": 28,
-  "n": 675,
-  "gap": 0.008070441418887842,
-  "lo": 0.002661882122123511,
-  "hi": 0.013479000715652174,
+  "n": 692,
+  "gap": 0.00808151167015709,
+  "lo": 0.0027996913040808317,
+  "hi": 0.01336333203623335,
   "expected": 0.004096151741283083,
   "flag": false,
   "enough": true
