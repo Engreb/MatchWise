@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T01:17:16Z",
+ "generated_at": "2026-12-16T16:01:53Z",
  "status": "warn",
  "checks": [
   {
@@ -13,14 +13,19 @@
    "area": "teams",
    "league": "Ligue 2",
    "message": "Fixtures that can't be predicted (team name not recognised?): En Avant Guingamp, Montpellier"
+  },
+  {
+   "level": "warn",
+   "area": "sources",
+   "message": "The Odds API last downloaded 2.4 days ago."
   }
  ],
  "drift": {
   "days": 28,
-  "n": 747,
-  "gap": 0.008252968616644924,
-  "lo": 0.0028931046898042576,
-  "hi": 0.01361283254348559,
+  "n": 751,
+  "gap": 0.008209704059758613,
+  "lo": 0.0028767850780134384,
+  "hi": 0.013542623041503787,
   "expected": 0.004096151741283083,
   "flag": false,
   "enough": true
