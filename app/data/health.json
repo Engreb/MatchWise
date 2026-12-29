@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T14:25:55Z",
+ "generated_at": "2026-12-29T01:15:33Z",
  "status": "warn",
  "checks": [
   {
@@ -12,7 +12,7 @@
    "level": "warn",
    "area": "teams",
    "league": "Primeira Liga",
-   "message": "Fixtures that can't be predicted (team name not recognised?): Estoril, Mar\u00edtimo, Sp Braga"
+   "message": "Fixtures that can't be predicted (team name not recognised?): Estoril, Mar\u00edtimo"
   },
   {
    "level": "warn",
@@ -23,10 +23,10 @@
  ],
  "drift": {
   "days": 28,
-  "n": 639,
-  "gap": 0.010484649232679848,
-  "lo": 0.004870784362610975,
-  "hi": 0.01609851410274872,
+  "n": 633,
+  "gap": 0.011263769786202273,
+  "lo": 0.005377922276261393,
+  "hi": 0.017149617296143154,
   "expected": 0.004096151741283083,
   "flag": false,
   "enough": true
